@@ -1,0 +1,19 @@
+# Raw clips never go to GitHub
+footage/*
+!footage/.gitkeep
+
+# Big files, and files a tool can make again
+*.mp4
+*.mov
+*.m4v
+*.wav
+pipeline/*/*/work/*
+library/*/work/*
+
+# Keys and private settings
+.env
+.env.*
+!.env.example
+CLAUDE.local.md
+.claude/settings.local.json
+.DS_Store
