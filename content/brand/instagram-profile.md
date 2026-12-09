@@ -4,7 +4,7 @@ These words go on your profile. Replace each TO DO with your answer.
 
 ## What I want a new visitor to do
 
-TO DO: 1 thing, like "book a call"
+TO DO: 1 action, like "book a call"
 
 ## Handle (your username)
 
