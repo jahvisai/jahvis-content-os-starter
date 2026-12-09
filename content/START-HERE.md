@@ -4,7 +4,7 @@ Open this `content` folder in Claude. Then say these lines, in this order.
 
 | Step | Say this | You get |
 |---|---|---|
-| 1 | "Set up my content folder" | Up to 7 questions. Claude saves each answer in your brand files |
+| 1 | "Set up my content folder" | Up to 10 questions. Claude saves each answer in your brand files |
 | 2 | "Check my content folder" | A list of what is done and what is missing. Claude changes nothing |
 | 3 | "Pick ideas" | 5 post ideas. The ones you like go on your idea board |
 | 4 | "Write a script for my top idea" | 1 script in your words, in its own folder |

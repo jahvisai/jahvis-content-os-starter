@@ -1,6 +1,7 @@
 # Content folder
 
 Business: TO DO
+Goal (next 90 days): TO DO. Every idea and script should move this goal.
 
 This folder holds one business's content: its brand, ideas, scripts, videos and posted work.
 TO DO in a file means the owner has not answered yet. Never fill a TO DO with a guess.
