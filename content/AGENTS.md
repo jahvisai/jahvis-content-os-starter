@@ -25,6 +25,7 @@ TO DO in a file means the owner has not answered yet. Never fill a TO DO with a 
 |---|---|
 | First time here, or brand files still say TO DO | the content-setup skill |
 | "Is my folder OK?" | the content-check skill |
+| Write or change my Instagram profile | `brand/instagram-profile.md` |
 | Find post ideas | the pick-ideas skill, `research/ideas.md` |
 | Write a script | the write-script skill |
 | See what worked | the weekly-review skill, `library/index.md` |
