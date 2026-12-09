@@ -2,7 +2,7 @@
 
 This folder keeps your brand, ideas, scripts, videos and posted work in 1 place. It is free, and you do not need to code.
 
-You answer up to 7 questions. Then Claude can suggest post ideas and write a script in your words.
+You answer up to 10 questions. Then Claude can suggest post ideas and write a script in your words.
 
 **You need:** a computer and the Claude desktop app with a paid plan (or Claude Code in Terminal, the app where you type commands). You need no other paid tool.
 
@@ -66,7 +66,7 @@ Say the words, or type the name.
 
 | Skill | Say | What it does |
 |---|---|---|
-| `/content-setup` | "Set up my content folder" | Asks up to 7 questions and saves each answer |
+| `/content-setup` | "Set up my content folder" | Asks up to 10 questions and saves each answer |
 | `/content-check` | "Check my content folder" | Finds what is missing. Changes nothing |
 | `/pick-ideas` | "Pick ideas" | Suggests 5 ideas and saves the ones you pick |
 | `/write-script` | "Write a script for my top idea" | Writes 1 script and checks its facts |
