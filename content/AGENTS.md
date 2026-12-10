@@ -14,6 +14,7 @@ TO DO in a file means the owner has not answered yet. Never fill a TO DO with a 
 - Never use a price or a result that is not in those files.
 - Read brand/DESIGN.md before you design or edit anything.
 - Every post idea must fit 1 pillar in brand/pillars.md. Use the exact pillar name.
+- Every post idea also gets 1 stage: TOFU, MOFU or BOFU, from brand/funnel.md. The ask in the post must match its stage.
 - A pillar is a main topic. Say "topic" first when you talk to me.
 - Ask me before you post, schedule, send or pay. Show me the final text or file first.
 - Never delete or overwrite a file in footage.
@@ -28,6 +29,7 @@ TO DO in a file means the owner has not answered yet. Never fill a TO DO with a 
 | "Is my folder OK?" | the content-check skill |
 | Write or change my Instagram profile | `brand/instagram-profile.md` |
 | Find post ideas | the pick-ideas skill, `research/ideas.md` |
+| Pick the stage and the ask of a post | `brand/funnel.md` |
 | Write a script | the write-script skill |
 | See what worked | the weekly-review skill, `library/index.md` |
 | Learn from other creators | `research/competitors.md`, `research/reference-videos/` |

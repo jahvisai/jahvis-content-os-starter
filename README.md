@@ -47,7 +47,7 @@ What to say next, and where each post goes: [`content/START-HERE.md`](content/ST
 |---|---|
 | `START-HERE.md` | What to say, in order, and where each post is |
 | `my-rules.md` | Your rules for Claude. We never change it |
-| `brand/` | Your voice, audience, offer, proof, pillars (the topics you post about), look and Instagram profile |
+| `brand/` | Your voice, audience, offer, proof, pillars (the topics you post about), funnel (the job and the ask of each post), look and Instagram profile |
 | `research/` | Your idea board, creators you study, and what your posts taught you |
 | `pipeline/` | Posts in progress. Each post is 1 folder that moves from `scripts` to `editing` to `ready` |
 | `library/` | Posted work and its numbers |
